@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>세무법인 [법인명] - 신뢰와 전문성</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-ko">세무법인</span>
+        <span class="logo-name">[법인명]</span>
+      </a>
+      <nav id="gnb">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <a href="#about">법인소개</a>
+            <ul class="dropdown">
+              <li><a href="#about">인사말</a></li>
+              <li><a href="#about">설립이념</a></li>
+              <li><a href="#about">연혁</a></li>
+              <li><a href="#location">오시는 길</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#services">업무분야</a>
+            <ul class="dropdown">
+              <li><a href="#services">법인세 · 소득세</a></li>
+              <li><a href="#services">부가가치세</a></li>
+              <li><a href="#services">상속 · 증여세</a></li>
+              <li><a href="#services">세무조사 대응</a></li>
+              <li><a href="#services">기장 · 재무제표</a></li>
+              <li><a href="#services">경영 컨설팅</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#team">구성원</a>
+            <ul class="dropdown">
+              <li><a href="#team">대표 세무사</a></li>
+              <li><a href="#team">소속 세무사</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#news">소식자료</a>
+            <ul class="dropdown">
+              <li><a href="#news">최근소식</a></li>
+              <li><a href="#news">세무뉴스레터</a></li>
+              <li><a href="#news">언론보도</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#contact">문의하기</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">법인소개</a></li>
+      <li><a href="#services" class="mobile-link">업무분야</a></li>
+      <li><a href="#team" class="mobile-link">구성원</a></li>
+      <li><a href="#news" class="mobile-link">소식자료</a></li>
+      <li><a href="#contact" class="mobile-link">문의하기</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: linear-gradient(135deg, #0d1f3c 0%, #1c3a6e 100%);">
+        <div class="hero-content">
+          <p class="hero-sub">신뢰와 전문성으로 함께하는</p>
+          <h1 class="hero-title">세금 문제,<br>정확하고 빠른 해결</h1>
+          <p class="hero-desc">30년 이상의 풍부한 경험을 바탕으로<br>기업과 개인의 세무 문제를 전문적으로 해결합니다.</p>
+          <div class="hero-btns">
+            <a href="#services" class="btn btn-primary">업무분야 보기</a>
+            <a href="#contact" class="btn btn-outline">무료 상담 신청</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: linear-gradient(135deg, #1a2744 0%, #2d4a8a 100%);">
+        <div class="hero-content">
+          <p class="hero-sub">상속 · 증여 전문</p>
+          <h1 class="hero-title">소중한 자산,<br>최적의 절세 전략</h1>
+          <p class="hero-desc">상속세·증여세 신고부터 사전 절세 설계까지<br>전문 세무사가 직접 처리합니다.</p>
+          <div class="hero-btns">
+            <a href="#services" class="btn btn-primary">상세 서비스 보기</a>
+            <a href="#contact" class="btn btn-outline">상담 예약하기</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: linear-gradient(135deg, #162035 0%, #1e3d5a 100%);">
+        <div class="hero-content">
+          <p class="hero-sub">세무조사 · 불복청구</p>
+          <h1 class="hero-title">세무조사 통지,<br>당황하지 마세요</h1>
+          <p class="hero-desc">세무조사 대리부터 이의신청, 심판청구까지<br>경험 많은 전문가가 함께합니다.</p>
+          <div class="hero-btns">
+            <a href="#services" class="btn btn-primary">대응 전략 보기</a>
+            <a href="#contact" class="btn btn-outline">긴급 상담하기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-controls">
+      <button class="slide-btn active" data-index="0"></button>
+      <button class="slide-btn" data-index="1"></button>
+      <button class="slide-btn" data-index="2"></button>
+    </div>
+    <a href="#about" class="hero-scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== NUMBERS ===== -->
+  <section class="numbers-bar">
+    <div class="container">
+      <div class="numbers-grid">
+        <div class="number-item">
+          <span class="number-value" data-target="30">0</span>
+          <span class="number-unit">년+</span>
+          <p class="number-label">업무 경력</p>
+        </div>
+        <div class="number-item">
+          <span class="number-value" data-target="2000">0</span>
+          <span class="number-unit">+</span>
+          <p class="number-label">누적 처리 건수</p>
+        </div>
+        <div class="number-item">
+          <span class="number-value" data-target="98">0</span>
+          <span class="number-unit">%</span>
+          <p class="number-label">고객 만족도</p>
+        </div>
+        <div class="number-item">
+          <span class="number-value" data-target="15">0</span>
+          <span class="number-unit">명</span>
+          <p class="number-label">전문 인력</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text" data-aos="fade-right">
+          <div class="section-label">법인소개</div>
+          <h2 class="section-title">
+            고객의 세금 문제를<br>
+            <span class="highlight">최우선</span>으로 생각합니다
+          </h2>
+          <p class="about-desc">
+            세무법인 [법인명]은 기업과 개인의 세무 문제를 전문적으로 해결하기 위해 설립된 전문 세무법인입니다.
+            법인세, 소득세, 부가가치세는 물론 상속·증여세, 세무조사 대응까지 폭넓은 세무 서비스를 제공합니다.
+          </p>
+          <p class="about-desc">
+            저희 법인은 단순한 신고 대행을 넘어, 고객의 상황을 깊이 이해하고 최적의 세금 절감 방안을 제시하는
+            진정한 세무 파트너가 되겠습니다.
+          </p>
+          <ul class="about-values">
+            <li><i class="fas fa-check-circle"></i> 정확하고 신속한 세무 처리</li>
+            <li><i class="fas fa-check-circle"></i> 투명한 수임 절차 및 비용</li>
+            <li><i class="fas fa-check-circle"></i> 지속적인 세무 관리 및 사후 서비스</li>
+            <li><i class="fas fa-check-circle"></i> 최신 세법 변화에 발빠른 대응</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">상담 문의하기</a>
+        </div>
+        <div class="about-visual" data-aos="fade-left">
+          <div class="about-card-stack">
+            <div class="about-card accent-card">
+              <i class="fas fa-balance-scale"></i>
+              <h3>전문성</h3>
+              <p>국세청 출신 및 세무 전문가로 구성된 최고 수준의 전문 팀</p>
+            </div>
+            <div class="about-card">
+              <i class="fas fa-handshake"></i>
+              <h3>신뢰</h3>
+              <p>30년 이상 쌓아온 고객과의 신뢰를 최고의 가치로 여깁니다</p>
+            </div>
+            <div class="about-card">
+              <i class="fas fa-shield-alt"></i>
+              <h3>안정성</h3>
+              <p>세무 리스크를 최소화하는 체계적인 세무 관리 시스템</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">업무분야</div>
+        <h2 class="section-title">전문 세무 서비스</h2>
+        <p class="section-subtitle">다양한 세무 분야에서 전문적인 서비스를 제공합니다</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>법인세 · 소득세</h3>
+          <p>법인 및 개인사업자의 세무 신고를 정확하게 처리하고, 합법적인 절세 전략을 수립합니다.</p>
+          <ul class="service-list">
+            <li>법인세 신고 및 절세 컨설팅</li>
+            <li>종합소득세 신고</li>
+            <li>세무 조정 및 결산</li>
+          </ul>
+          <a href="#contact" class="service-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i class="fas fa-receipt"></i></div>
+          <h3>부가가치세</h3>
+          <p>부가가치세 신고 및 환급 업무를 신속하고 정확하게 처리하여 세금 부담을 최소화합니다.</p>
+          <ul class="service-list">
+            <li>부가세 신고 (예정/확정)</li>
+            <li>환급 신청 및 관리</li>
+            <li>면세·과세 사업자 전환 자문</li>
+          </ul>
+          <a href="#contact" class="service-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card featured" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-badge">전문 분야</div>
+          <div class="service-icon"><i class="fas fa-home"></i></div>
+          <h3>상속 · 증여세</h3>
+          <p>상속세·증여세 신고부터 사전 절세 설계까지, 소중한 자산을 안전하게 이전하도록 돕습니다.</p>
+          <ul class="service-list">
+            <li>상속세 신고 및 절세 설계</li>
+            <li>증여세 신고 및 사전 증여 계획</li>
+            <li>가업 승계 · 차등 배당 전략</li>
+            <li>부동산 · 비상장주식 평가</li>
+          </ul>
+          <a href="#contact" class="service-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon"><i class="fas fa-search"></i></div>
+          <h3>세무조사 대응</h3>
+          <p>세무조사 통지 시 신속한 대처와 체계적인 대응으로 최소한의 추징을 이끌어냅니다.</p>
+          <ul class="service-list">
+            <li>세무조사 사전 준비 및 대리</li>
+            <li>이의신청 · 심판청구</li>
+            <li>과세전적부심사 청구</li>
+          </ul>
+          <a href="#contact" class="service-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+          <h3>기장 · 재무제표</h3>
+          <p>체계적인 기장 관리와 정확한 재무제표 작성으로 건강한 기업 재무 기반을 마련합니다.</p>
+          <ul class="service-list">
+            <li>월별 기장 및 세무 관리</li>
+            <li>결산 재무제표 작성</li>
+            <li>급여 · 4대보험 관리</li>
+          </ul>
+          <a href="#contact" class="service-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>경영 컨설팅</h3>
+          <p>세무 전문 지식을 바탕으로 기업 운영 전반에 걸친 경영 자문 서비스를 제공합니다.</p>
+          <ul class="service-list">
+            <li>법인 설립 · 전환 자문</li>
+            <li>M&A · 기업구조 개편</li>
+            <li>재무 · 세무 전략 수립</li>
+          </ul>
+          <a href="#contact" class="service-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">업무 프로세스</div>
+        <h2 class="section-title">체계적인 세무 서비스 절차</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="fas fa-phone-alt"></i></div>
+          <h3>초기 상담</h3>
+          <p>전화 또는 방문 상담을 통해 고객의 상황과 요구사항을 파악합니다</p>
+        </div>
+        <div class="process-arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process-step" data-aos="fade-up" data-aos-delay="150">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="fas fa-clipboard-list"></i></div>
+          <h3>서류 검토</h3>
+          <p>필요 서류를 수집하고 세무 상황을 면밀히 분석합니다</p>
+        </div>
+        <div class="process-arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="fas fa-calculator"></i></div>
+          <h3>전략 수립</h3>
+          <p>최적의 절세 전략과 처리 방안을 수립하고 안내합니다</p>
+        </div>
+        <div class="process-arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="process-step" data-aos="fade-up" data-aos-delay="450">
+          <div class="step-num">04</div>
+          <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+          <h3>신고 · 완료</h3>
+          <p>세무 신고를 완료하고 결과를 보고드립니다</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <section id="team" class="section team-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">구성원</div>
+        <h2 class="section-title">전문가 팀</h2>
+        <p class="section-subtitle">풍부한 경험과 전문성을 갖춘 세무 전문가들이 함께합니다</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="team-photo">
+            <div class="photo-placeholder"><i class="fas fa-user-tie"></i></div>
+          </div>
+          <div class="team-info">
+            <h3>[대표 세무사명]</h3>
+            <p class="team-position">대표 세무사</p>
+            <ul class="team-career">
+              <li>전) 국세청 세무조사관</li>
+              <li>세무사 자격증 취득</li>
+              <li>법인세 · 상속세 전문</li>
+            </ul>
+          </div>
+        </div>
+        <div class="team-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="team-photo">
+            <div class="photo-placeholder"><i class="fas fa-user-tie"></i></div>
+          </div>
+          <div class="team-info">
+            <h3>[세무사명]</h3>
+            <p class="team-position">수석 세무사</p>
+            <ul class="team-career">
+              <li>세무사 자격증 취득</li>
+              <li>상속 · 증여세 전문</li>
+              <li>부동산 세무 자문</li>
+            </ul>
+          </div>
+        </div>
+        <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-photo">
+            <div class="photo-placeholder"><i class="fas fa-user-tie"></i></div>
+          </div>
+          <div class="team-info">
+            <h3>[세무사명]</h3>
+            <p class="team-position">세무사</p>
+            <ul class="team-career">
+              <li>세무사 자격증 취득</li>
+              <li>법인 기장 전문</li>
+              <li>부가가치세 전문</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <section id="news" class="section news-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">소식자료</div>
+        <h2 class="section-title">최근 소식</h2>
+      </div>
+      <div class="news-grid">
+        <div class="news-card featured-news" data-aos="fade-right">
+          <div class="news-tag">세무뉴스</div>
+          <h3>2026년 세법 개정 주요 내용 안내</h3>
+          <p>2026년부터 적용되는 세법 개정 내용을 정리했습니다. 법인세율 조정, 상속세 과세 체계 개편, 부동산 관련 세제 변경 등 기업과 개인에게 영향을 미치는 주요 사항을 안내드립니다.</p>
+          <div class="news-meta">
+            <span class="news-date"><i class="fas fa-calendar-alt"></i> 2026.06.01</span>
+            <a href="#" class="news-read">자세히 보기</a>
+          </div>
+        </div>
+        <div class="news-side">
+          <div class="news-item" data-aos="fade-left" data-aos-delay="0">
+            <div class="news-tag small">상속·증여</div>
+            <h4>상속세 신고 기한 및 절차 안내</h4>
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 2026.05.15</p>
+          </div>
+          <div class="news-item" data-aos="fade-left" data-aos-delay="100">
+            <div class="news-tag small">세무조사</div>
+            <h4>세무조사 사전통지 대응 체크리스트</h4>
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 2026.04.20</p>
+          </div>
+          <div class="news-item" data-aos="fade-left" data-aos-delay="200">
+            <div class="news-tag small">법인세</div>
+            <h4>법인 결산 전 반드시 확인해야 할 세무 사항</h4>
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 2026.03.30</p>
+          </div>
+          <div class="news-item" data-aos="fade-left" data-aos-delay="300">
+            <div class="news-tag small">부동산</div>
+            <h4>2026년 양도소득세 신고 유의사항</h4>
+            <p class="news-date"><i class="fas fa-calendar-alt"></i> 2026.03.05</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">문의하기</div>
+        <h2 class="section-title">상담 및 문의</h2>
+        <p class="section-subtitle">세무와 관련한 어떠한 질문이든 편하게 문의해 주세요</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrap" data-aos="fade-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">성함 <span class="required">*</span></label>
+                <input type="text" id="name" name="name" placeholder="홍길동" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">연락처 <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">이메일</label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="service">문의 분야 <span class="required">*</span></label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>업무분야를 선택해 주세요</option>
+                <option value="법인세·소득세">법인세 · 소득세</option>
+                <option value="부가가치세">부가가치세</option>
+                <option value="상속·증여세">상속 · 증여세</option>
+                <option value="세무조사">세무조사 대응</option>
+                <option value="기장">기장 · 재무제표</option>
+                <option value="컨설팅">경영 컨설팅</option>
+                <option value="기타">기타</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">문의 내용 <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="문의하실 내용을 자세히 적어주시면 빠른 답변을 드리겠습니다." required></textarea>
+            </div>
+            <div class="form-privacy">
+              <label class="checkbox-label">
+                <input type="checkbox" id="privacy" name="privacy" required />
+                <span>[필수] 개인정보 수집 및 이용에 동의합니다</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">문의 보내기</button>
+          </form>
+        </div>
+        <div class="contact-info" data-aos="fade-left">
+          <div class="info-card">
+            <h3>오시는 길</h3>
+            <ul class="info-list">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <strong>주소</strong>
+                  <p>서울특별시 [구] [도로명주소]<br>[빌딩명] [층]호</p>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong>전화</strong>
+                  <p>02-0000-0000</p>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-fax"></i>
+                <div>
+                  <strong>팩스</strong>
+                  <p>02-0000-0001</p>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <strong>이메일</strong>
+                  <p>info@[법인명].co.kr</p>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-clock"></i>
+                <div>
+                  <strong>업무시간</strong>
+                  <p>평일 09:00 – 18:00<br><span class="text-muted">토·일·공휴일 휴무</span></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div id="location" class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <p>지도 영역<br><small>카카오맵 또는 네이버지도를 삽입해 주세요</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="logo">
+              <span class="logo-ko">세무법인</span>
+              <span class="logo-name">[법인명]</span>
+            </a>
+            <p>신뢰와 전문성으로 고객의 세금 문제를 해결하는 전문 세무법인입니다.</p>
+          </div>
+          <div class="footer-links">
+            <h4>바로가기</h4>
+            <ul>
+              <li><a href="#about">법인소개</a></li>
+              <li><a href="#services">업무분야</a></li>
+              <li><a href="#team">구성원</a></li>
+              <li><a href="#news">소식자료</a></li>
+              <li><a href="#contact">문의하기</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>업무분야</h4>
+            <ul>
+              <li><a href="#services">법인세 · 소득세</a></li>
+              <li><a href="#services">부가가치세</a></li>
+              <li><a href="#services">상속 · 증여세</a></li>
+              <li><a href="#services">세무조사 대응</a></li>
+              <li><a href="#services">기장 · 재무제표</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-info">
+            <h4>연락처</h4>
+            <p><i class="fas fa-phone"></i> 02-0000-0000</p>
+            <p><i class="fas fa-envelope"></i> info@[법인명].co.kr</p>
+            <p><i class="fas fa-map-marker-alt"></i> 서울특별시 [구] [주소]</p>
+            <div class="footer-sns">
+              <a href="#" aria-label="카카오톡 채널"><i class="fas fa-comment"></i></a>
+              <a href="#" aria-label="유튜브"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="블로그"><i class="fas fa-blog"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 세무법인 [법인명]. All rights reserved.</p>
+        <ul class="footer-policy">
+          <li><a href="#">개인정보처리방침</a></li>
+          <li><a href="#">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== TOP BUTTON ===== -->
+  <button id="topBtn" class="top-btn" aria-label="맨 위로">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== 카카오 채널 플로팅 버튼 ===== -->
+  <a href="#contact" class="kakao-float" aria-label="카카오 상담">
+    <i class="fas fa-comment-dots"></i>
+    <span>무료상담</span>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
